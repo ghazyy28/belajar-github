@@ -1,2 +1,2 @@
 # belajar-github
-apapun iotu
+Ghazy tahi.
