@@ -1,2 +1,2 @@
 # belajar-github
-Ghazy tahi.
+Ghazy tahi. ubah tahi jadi anjing.
